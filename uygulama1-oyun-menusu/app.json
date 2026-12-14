@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Gölge Diyarı",
+    "slug": "oyun-menusu",
+    "version": "1.0.0",
+    "scheme": "oyun-menusu",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

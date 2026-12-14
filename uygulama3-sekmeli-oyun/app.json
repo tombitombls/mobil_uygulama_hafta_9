@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Sekmeli Oyun",
+    "slug": "sekmeli-oyun",
+    "version": "1.0.0",
+    "scheme": "sekmeli-oyun",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

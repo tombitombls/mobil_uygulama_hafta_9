@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Bölüm Seçimi",
+    "slug": "bolum-secimi",
+    "version": "1.0.0",
+    "scheme": "bolum-secimi",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
